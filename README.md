@@ -9,7 +9,7 @@
   <img src="assets/terminalw.png" alt="Hardware Update Advisor on Windows" width="49%" />
 </p>
 <p align="center">
-  <img src="assets/rise.png alt="Rise la mascota de Update Wise" width="100%" />
+  <img src="assets/rise.png" alt="Rise la mascota de Update Wise" width="100%" />
 </p>
 
 <div align="center">
